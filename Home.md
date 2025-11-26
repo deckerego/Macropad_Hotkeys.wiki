@@ -6,7 +6,7 @@ See [README - Configuration](https://github.com/deckerego/Macropad_Hotkeys?tab=r
 
 ## Gaming
 
-[No Man's Sky](url)
+[No Man's Sky](/deckerego/Macropad_Hotkeys/wiki/Gaming#no-mans-sky)
 
 ## DaVinci Resolve
 
