@@ -1,3 +1,6 @@
+# Gaming Macros
+
+## No Man's Sky
 ```
 # MACROPAD Hotkeys: No Man's Sky
 
