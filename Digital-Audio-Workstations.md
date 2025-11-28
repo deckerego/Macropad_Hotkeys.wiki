@@ -1,3 +1,41 @@
+# Audio Engineering
+
+## Audacity
+```
+# MACROPAD Hotkeys: Audacity global shortcuts
+
+from adafruit_hid.keycode import Keycode
+from sleep import Sleep
+
+app = {
+    'name' : 'Audacity',
+    'timeout': 600,
+    'macros' : [
+        # COLOR    LABEL    KEY SEQUENCE
+        # 1st row ----------
+        (0x187500, '- ', [Keycode.COMMAND, Keycode.ONE]),
+        (0x209000, 'Zoom', [Keycode.COMMAND, 'f']),
+        (0x187500, ' +', [Keycode.COMMAND, Keycode.THREE]),
+        # 2nd row ----------
+        (0x201000, '|<', Keycode.HOME),
+        (0xA09000, '>||', Keycode.SPACE),
+        (0x201000, '>|', Keycode.END ),
+        # 3rd row ----------
+        (0x202060, 'Undo', [Keycode.COMMAND, 'z']),
+        (0x540908, ' Rec ', 'r'),
+        (0x540908, 'RecNew', [Keycode.LEFT_SHIFT, 'r']),
+        # 4th row ----------
+        (0xA09000, 'Mute', [Keycode.LEFT_SHIFT, 'u']),
+        (0x000000, '       ', []),
+        (0xA09000, 'Solo', [Keycode.LEFT_SHIFT, 's']),
+        # Rotary Encoder ---
+        (0x000000, None, Sleep()),
+        (0x000000, None, ','),
+        (0x000000, None, '.'),
+    ]
+}
+```
+
 # Music DAWs
 
 ## MIDI Drum Kit
@@ -10,7 +48,6 @@ from sleep import Sleep
 
 app = {
     'name' : 'Drum Kit',
-    'order': 3,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
@@ -48,7 +85,6 @@ from sleep import Sleep
 
 app = {
     'name' : 'GarageBand',
-    'order': 6,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
