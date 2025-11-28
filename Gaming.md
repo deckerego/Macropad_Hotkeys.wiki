@@ -11,7 +11,6 @@ from sleep import Sleep
 
 app = {
     'name' : 'No Man\'s Sky',
-    'order': 5,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
