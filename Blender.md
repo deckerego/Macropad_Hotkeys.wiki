@@ -9,7 +9,6 @@ from sleep import Sleep
 
 app = {
     'name' : 'Blender',
-    'order': 1,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
