@@ -9,7 +9,6 @@ from sleep import Sleep
 
 app = {
     'name' : 'Numpad',
-    'order': 2,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
@@ -45,7 +44,6 @@ from sleep import Sleep
 
 app = {
     'name' : 'MacOS Safari',
-    'order': 4,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
@@ -86,7 +84,6 @@ from sleep import Sleep
 
 app = {
     'name' : 'Zoom',
-    'order': 0,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
