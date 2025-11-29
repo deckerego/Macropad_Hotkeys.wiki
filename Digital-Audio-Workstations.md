@@ -3,6 +3,7 @@
 ## Audacity
 ```
 # MACROPAD Hotkeys: Audacity global shortcuts
+# https://manual.audacityteam.org/man/keyboard_shortcut_reference.html
 
 from adafruit_hid.keycode import Keycode
 from sleep import Sleep
