@@ -31,7 +31,7 @@ app = {
         (0x209000, ' ', []),
         # 4th row ----------
         (0xA52226, 'In', 'i'),
-        (0x550206, 'Clear', 'x'),
+        (0x550206, 'Clear', [Keycode.OPTION, 'x']),
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
@@ -72,7 +72,7 @@ app = {
         (0x209000, 'Next', Keycode.DOWN_ARROW),
         # 4th row ----------
         (0xA52226, 'In', 'i'),
-        (0x550206, 'Clear', 'x'),
+        (0x550206, 'Clear', [Keycode.OPTION, 'x']),
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
@@ -111,7 +111,7 @@ app = {
         (0x209000, 'Next', Keycode.DOWN_ARROW),
         # 4th row ----------
         (0xA52226, 'In', 'i'),
-        (0x550206, 'Clear', 'x'),
+        (0x550206, 'Clear', [Keycode.OPTION, 'x']),
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
@@ -150,7 +150,7 @@ app = {
         (0x209000, 'Next', Keycode.DOWN_ARROW),
         # 4th row ----------
         (0xA52226, 'In', 'i'),
-        (0x550206, 'Clear', 'x'),
+        (0x550206, 'Clear', [Keycode.OPTION, 'x']),
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
