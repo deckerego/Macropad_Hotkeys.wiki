@@ -46,7 +46,7 @@ from adafruit_hid.keycode import Keycode
 app = {
     'name' : 'BG3 Navigate',
     'timeout': 1800,
-    'order': 5,
+    'order': 0,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
@@ -54,7 +54,7 @@ app = {
         (0x095E06, 'Journl', Keycode.J),
         (0x540908, 'Map',    Keycode.M),
         # 2nd row ----------
-        (0x034E59, 'Highlte', '`'),
+        (0x034E59, 'Label ', Keycode.COMMAND),
         (0x505050, 'Tactic', Keycode.O),
         (0x4F0354, 'Center', Keycode.HOME),
         # 3rd row ----------
@@ -89,7 +89,7 @@ app = {
         (0x544408, 'Slot 2', Keycode.TWO),
         (0x544408, 'Slot 3', Keycode.THREE),
         # 2#rd row ----------
-        (0x034E59, 'Label ', Keycode.ALT),
+        (0x034E59, 'Label ', Keycode.COMMAND),
         (0x505050, 'Tactic', Keycode.O),
         (0x4F0354, 'Center', Keycode.HOME),
         # 3th row ----------
@@ -116,7 +116,7 @@ from adafruit_hid.keycode import Keycode
 app = {
     'name' : 'BG3 Item Slots',
     'timeout': 1800,
-    'order': 7,
+    'order': 2,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
