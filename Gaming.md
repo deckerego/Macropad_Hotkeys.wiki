@@ -45,6 +45,7 @@ from adafruit_hid.keycode import Keycode
 
 app = {
     'name' : 'BG3 Navigate',
+    'timeout': 1800,
     'order': 0,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
@@ -79,6 +80,7 @@ from adafruit_hid.keycode import Keycode
 
 app = {
     'name' : 'BG3 Item Slots',
+    'timeout': 1800,
     'order': 1,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
