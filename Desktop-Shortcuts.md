@@ -27,7 +27,7 @@ app = {
         (0xA52226, ' ClpScr', [Keycode.CONTROL, Keycode.LEFT_SHIFT, Keycode.COMMAND, Keycode.FOUR]),
         # 4th row ----------
         (0x004166, 'Bright-', [Toolbar(ConsumerControlCode.BRIGHTNESS_DECREMENT)]),
-        (0x080808, 'Sleep', [Keycode.POWER]),
+        (0x080808, ' Lock ', [Keycode.LEFT_CONTROL, Keycode.COMMAND, Keycode.Q]),
         (0x004166, 'Bright+', [Toolbar(ConsumerControlCode.BRIGHTNESS_INCREMENT)]),
         # Rotary Encoder ---
         (0x000000, None, [Toolbar(ConsumerControlCode.MUTE)]),
