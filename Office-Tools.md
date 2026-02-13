@@ -1,5 +1,42 @@
 # Office & Productivity Tools
 
+## Media Keys
+```
+# MACROPAD Hotkeys: Media Keys (the alternate Fn keys)
+
+from adafruit_hid.keycode import Keycode
+from adafruit_hid.consumer_control_code import ConsumerControlCode
+from consumer import Toolbar
+
+app = {
+    'name' : 'Media Keys',
+    'timeout': 1800,
+    'macros' : [
+        # COLOR    LABEL    KEY SEQUENCE
+        # 1st row ----------
+        (0x209000, ' |< ', [Toolbar(ConsumerControlCode.SCAN_PREVIOUS_TRACK)]),
+        (0xA09000, ' >|| ', [Toolbar(ConsumerControlCode.PLAY_PAUSE)]),
+        (0x201000, ' >| ', [Toolbar(ConsumerControlCode.SCAN_NEXT_TRACK)]),
+        # 2nd row ----------
+        (0x201000, ' << ', [Toolbar(ConsumerControlCode.REWIND)]),
+        (0x988800, ' [] ', [Toolbar(ConsumerControlCode.STOP)]),
+        (0x209000, ' >> ', [Toolbar(ConsumerControlCode.FAST_FORWARD)]),
+        # 3rd row ----------
+        (0xA52226, 'ScrShot', [Keycode.LEFT_SHIFT, Keycode.COMMAND, Keycode.FOUR]),
+        (0x640A66, ' RecScr', [Keycode.LEFT_SHIFT, Keycode.COMMAND, Keycode.FIVE]),
+        (0xA52226, ' ClpScr', [Keycode.CONTROL, Keycode.LEFT_SHIFT, Keycode.COMMAND, Keycode.FOUR]),
+        # 4th row ----------
+        (0x004166, 'Bright-', [Toolbar(ConsumerControlCode.BRIGHTNESS_DECREMENT)]),
+        (0x080808, 'Sleep', [Keycode.POWER]),
+        (0x004166, 'Bright+', [Toolbar(ConsumerControlCode.BRIGHTNESS_INCREMENT)]),
+        # Rotary Encoder ---
+        (0x000000, None, [Toolbar(ConsumerControlCode.MUTE)]),
+        (0x000000, None, [Toolbar(ConsumerControlCode.VOLUME_DECREMENT)]),
+        (0x000000, None, [Toolbar(ConsumerControlCode.VOLUME_INCREMENT)]),
+    ]
+}
+```
+
 ## Number Pad
 ```
 # MACROPAD Hotkeys: Universal Numpad
@@ -80,7 +117,6 @@ app = {
 from adafruit_hid.keycode import Keycode
 from adafruit_hid.consumer_control_code import ConsumerControlCode
 from consumer import Toolbar
-from sleep import Sleep
 
 app = {
     'name' : 'Zoom',
@@ -103,7 +139,7 @@ app = {
         (0x000000, 'VolMute', [Toolbar(ConsumerControlCode.MUTE)]),
         (0x080F54, '  Vol+ ', [Toolbar(ConsumerControlCode.VOLUME_INCREMENT)]),
         # Rotary Encoder ---
-        (0x000000, None, Sleep()),
+        (0x000000, None, [Toolbar(ConsumerControlCode.MUTE)]),
         (0x000000, None, [Toolbar(ConsumerControlCode.VOLUME_DECREMENT)]),
         (0x000000, None, [Toolbar(ConsumerControlCode.VOLUME_INCREMENT)]),
     ]
