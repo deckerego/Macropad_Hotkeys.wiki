@@ -16,11 +16,11 @@ app = {
         # 1st row ----------
         (0x209000, ' |< ', [Toolbar(ConsumerControlCode.SCAN_PREVIOUS_TRACK)]),
         (0xA09000, ' >|| ', [Toolbar(ConsumerControlCode.PLAY_PAUSE)]),
-        (0x201000, ' >| ', [Toolbar(ConsumerControlCode.SCAN_NEXT_TRACK)]),
+        (0x209000, ' >| ', [Toolbar(ConsumerControlCode.SCAN_NEXT_TRACK)]),
         # 2nd row ----------
-        (0x201000, ' << ', [Toolbar(ConsumerControlCode.REWIND)]),
-        (0x988800, ' [] ', [Toolbar(ConsumerControlCode.STOP)]),
-        (0x209000, ' >> ', [Toolbar(ConsumerControlCode.FAST_FORWARD)]),
+        (0x988800, ' << ', [Toolbar(ConsumerControlCode.REWIND)]),
+        (0x201000, ' [] ', [Toolbar(ConsumerControlCode.STOP)]),
+        (0x988800, ' >> ', [Toolbar(ConsumerControlCode.FAST_FORWARD)]),
         # 3rd row ----------
         (0xA52226, 'ScrShot', [Keycode.LEFT_SHIFT, Keycode.COMMAND, Keycode.FOUR]),
         (0x640A66, ' RecScr', [Keycode.LEFT_SHIFT, Keycode.COMMAND, Keycode.FIVE]),
