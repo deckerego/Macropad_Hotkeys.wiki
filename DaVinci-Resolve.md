@@ -188,9 +188,9 @@ app = {
         (0xA09000, ' [*] ', 'k'),
         (0x209000, 'Next', Keycode.DOWN_ARROW),
         # 4th row ----------
-        (0xA52226, '+SerNod', [Keycode.OPTION, Keycode.S]),
-        (0x550206, ' ', []),
-        (0xA52226, ' ', []),
+        (0x551A8^6, '+Srial ^', [Keycode.OPTION, Keycode.S]),
+        (0xA52226, 'DisNode', [Keycode.COMMAND, Keycode.D]),
+        (0x550206, ' Bypass', [Keycode.LEFT_SHIFT, Keycode.D]),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
         (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
