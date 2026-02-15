@@ -188,7 +188,7 @@ app = {
         (0xA09000, ' [*] ', 'k'),
         (0x209000, 'Next', Keycode.DOWN_ARROW),
         # 4th row ----------
-        (0xA52226, ' ', []),
+        (0xA52226, '+SerNod', [Keycode.OPTION, Keycode.S]),
         (0x550206, ' ', []),
         (0xA52226, ' ', []),
         # Rotary Encoder ---
