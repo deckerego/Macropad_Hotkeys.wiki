@@ -35,8 +35,8 @@ app = {
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]]),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
     ]
 }
 ```
@@ -76,8 +76,8 @@ app = {
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]]),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
     ]
 }
 ```
@@ -115,8 +115,8 @@ app = {
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]]),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
     ]
 }
 ```
@@ -154,8 +154,8 @@ app = {
         (0xA52226, ' ', []),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]]),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
     ]
 }
 ```
@@ -193,8 +193,8 @@ app = {
         (0x550206, ' Bypass', [Keycode.LEFT_SHIFT, Keycode.D]),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]]),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
     ]
 }
 ```
@@ -232,8 +232,8 @@ app = {
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW], [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]]),
-        (0x000000, None, [[Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW], [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
+        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
     ]
 }
 ```
