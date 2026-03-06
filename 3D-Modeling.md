@@ -64,7 +64,7 @@ app = {
         (0x660556, 'Scale', Keycode.S ),
         (0x20660A, 'Rotate', Keycode.R),
         # Rotary Encoder ---
-        (0x000000, None, Sleep()),
+        (0x000000, None, Keycode.B),
         (0x000000, None, Keycode.I),
         (0x000000, None, Keycode.O),
     ]
