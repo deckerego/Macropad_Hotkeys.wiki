@@ -53,7 +53,7 @@ app = {
         (0x0A3B66, 'Object', Keycode.Z),
         # 2nd row ----------
         (0x663F00, 'Measure', Keycode.U),
-        (0x660556, 'Arrange', Keycode.D),
+        (0x660556, ' Arrange', Keycode.D),
         (0x663F00, 'Slice', [Keycode.COMMAND, Keycode.SIX]),
         # 3rd row ----------
         (0x0A3B66, 'Face', Keycode.F  ),
