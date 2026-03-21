@@ -8,6 +8,7 @@ from adafruit_hid.keycode import Keycode
 from adafruit_hid.consumer_control_code import ConsumerControlCode
 from consumer import Toolbar
 from sleep import Sleep
+from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Media]',
@@ -35,8 +36,8 @@ app = {
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, -1)]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, 1)]),
     ]
 }
 ```
@@ -49,6 +50,7 @@ from adafruit_hid.keycode import Keycode
 from adafruit_hid.consumer_control_code import ConsumerControlCode
 from consumer import Toolbar
 from sleep import Sleep
+from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Cut]',
@@ -76,8 +78,8 @@ app = {
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, -1)]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, 1)]),
     ]
 }
 ```
@@ -88,6 +90,7 @@ app = {
 
 from adafruit_hid.keycode import Keycode
 from sleep import Sleep
+from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Edit]',
@@ -115,8 +118,8 @@ app = {
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, -1)]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, 1)]),
     ]
 }
 ```
@@ -127,6 +130,7 @@ app = {
 
 from adafruit_hid.keycode import Keycode
 from sleep import Sleep
+from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Fusion]',
@@ -154,8 +158,8 @@ app = {
         (0xA52226, ' ', []),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, -1)]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, 1)]),
     ]
 }
 ```
@@ -166,6 +170,7 @@ app = {
 
 from adafruit_hid.keycode import Keycode
 from sleep import Sleep
+from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Color]',
@@ -193,8 +198,8 @@ app = {
         (0x550206, ' Bypass', [Keycode.LEFT_SHIFT, Keycode.D]),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, -1)]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, 1)]),
     ]
 }
 ```
@@ -205,6 +210,7 @@ app = {
 
 from adafruit_hid.keycode import Keycode
 from sleep import Sleep
+from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Fairlight]',
@@ -232,8 +238,8 @@ app = {
         (0xA52226, 'Out', 'o'),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.LEFT_ARROW]),
-        (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.RIGHT_ARROW]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, -1)]),
+        (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, 1)]),
     ]
 }
 ```
