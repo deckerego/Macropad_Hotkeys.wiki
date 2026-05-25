@@ -64,7 +64,7 @@ app = {
         # 4th row ----------
         (0x095E06, 'Save', Keycode.F5),
         (0x505050, 'Sheet', Keycode.N),
-        (0x095E06, 'Load', Keycode.F8),
+        (0x095E06, 'Alchmy', Keycode.H),
         # Rotary Encoder ---
         (0x000000, None, Keycode.TAB),
         (0x000000, None, '['),
