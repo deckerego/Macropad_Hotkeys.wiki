@@ -73,9 +73,9 @@ app = {
         (0x209000, ' ', []),
         (0x209000, ' ', []),
         # 4th row ----------
-        (0xA52226, 'Good', 'S'),
+        (0xA52226, 'Good', Keycode.S),
         (0x209000, ' ', []),
-        (0xA52226, 'Reject', 'X'),
+        (0xA52226, 'Reject', Keycode.X),
         # Rotary Encoder ---
         (0x000000, None, Sleep()),
         (0x000000, None, [Keycode.COMMAND, Mouse(Mouse.WHEEL, -1)]),
