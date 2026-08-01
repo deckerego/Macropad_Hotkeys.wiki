@@ -54,7 +54,7 @@ from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Photo]',
-    'order': 0,
+    'order': 1,
     'timeout': 600,
     'launch': 
         (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.TWO]),
@@ -96,7 +96,7 @@ from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Cut]',
-    'order': 1,
+    'order': 2,
     'timeout': 600,
     'launch': 
         (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.THREE]),
@@ -136,7 +136,7 @@ from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Edit]',
-    'order': 2,
+    'order': 3,
     'timeout': 600,
     'launch': 
         (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.FOUR]),
@@ -176,7 +176,7 @@ from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Fusion]',
-    'order': 3,
+    'order': 4,
     'timeout': 600,
     'launch': 
         (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.FIVE]),
@@ -216,7 +216,7 @@ from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Color]',
-    'order': 4,
+    'order': 5,
     'timeout': 600,
     'launch': 
         (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.SIX]),
@@ -256,7 +256,7 @@ from mouse import Mouse
 
 app = {
     'name' : 'DV Resolve [Fairlight]',
-    'order': 5,
+    'order': 6,
     'timeout': 600,
     'launch': 
         (0x000000, None, [Keycode.LEFT_SHIFT, Keycode.SEVEN]),
