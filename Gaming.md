@@ -157,7 +157,7 @@ from adafruit_hid.keycode import Keycode
 app = {
     'name' : 'Wing Commander',
     'timeout': 1800,
-    'order': 3,
+    'order': 30,
     'macros' : [
         # COLOR    LABEL    KEY SEQUENCE
         # 1st row ----------
@@ -169,16 +169,16 @@ app = {
         (0x085444, 'Battle', Keycode.F6),
         (0x085444, 'Tactic', Keycode.F7),
         # 3rd row ----------
-        (0x440854, 'Speed+ ', Keycode.KEYPAD_PLUS),
+        (0x440854, 'Speed- ', Keycode.MINUS),
         (0x440854, ' After ', Keycode.TAB),
-        (0x440854, ' -Speed', Keycode.KEYPAD_MINUS),
+        (0x440854, ' +Speed', Keycode.EQUALS),
         # 4th row ----------
-        (0x544408, 'RollL ', Keycode.INSERT),
+        (0x544408, 'RollL ', Keycode.COMMA),
         (0x544408, 'Center', Keycode.KEYPAD_FIVE),
-        (0x544408, ' RollR', Keycode.DELETE),
+        (0x544408, ' RollR', Keycode.PERIOD),
         # Rotary Encoder ---
-        (0x000000, None, Keycode.W),
         (0x000000, None, Keycode.L),
+        (0x000000, None, Keycode.W),
         (0x000000, None, Keycode.G),
     ]
 }
