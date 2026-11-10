@@ -171,7 +171,7 @@ app = {
         # 3rd row ----------
         (0x440854, 'Speed+ ', Keycode.KEYPAD_PLUS),
         (0x440854, ' After ', Keycode.TAB),
-        (0x440854, ' Speed-', Keycode. KEYPAD_MINUS),
+        (0x440854, ' Speed-', Keycode.KEYPAD_MINUS),
         # 4th row ----------
         (0x544408, 'RollL ', Keycode.INS),
         (0x544408, 'Center', Keycode.KEYPAD_FIVE),
