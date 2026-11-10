@@ -142,3 +142,44 @@ app = {
     ]
 }
 ```
+
+# Classic Gaming
+
+## Wing Commander I
+
+[https://download.wcnews.com/files/manuals/Wing%20Commander%20-%20Reference%20Card.pdf](https://download.wcnews.com/files/manuals/Wing%20Commander%20-%20Reference%20Card.pdf)
+
+```
+# MACROPAD Hotkeys: Wing Commander
+
+from adafruit_hid.keycode import Keycode
+
+app = {
+    'name' : 'Wing Commander',
+    'timeout': 1800,
+    'order': 3,
+    'macros' : [
+        # COLOR    LABEL    KEY SEQUENCE
+        # 1st row ----------
+        (0x544408, 'Left ', Keycode.F2),
+        (0x544408, 'Front', Keycode.F1),
+        (0x544408, ' Right', Keycode.F3),
+        # 2nd row ----------
+        (0x085444, 'Chase', Keycode.F5),
+        (0x085444, 'Battle', Keycode.F6),
+        (0x085444, 'Tactic', Keycode.F7),
+        # 3rd row ----------
+        (0x440854, 'Speed+ ', Keycode.PLUS),
+        (0x440854, ' After ', Keycode.TAB),
+        (0x440854, ' Speed-', Keycode.MINUS),
+        # 4th row ----------
+        (0x544408, 'RollL ', Keycode.INS),
+        (0x544408, 'Center', Keycode.KEYPAD_FIVE),
+        (0x544408, ' RollR', Keycode.DEL),
+        # Rotary Encoder ---
+        (0x000000, None, Keycode.W),
+        (0x000000, None, Keycode.L),
+        (0x000000, None, Keycode.G),
+    ]
+}
+```
