@@ -173,9 +173,9 @@ app = {
         (0x440854, ' After ', Keycode.TAB),
         (0x440854, ' Speed-', Keycode.KEYPAD_MINUS),
         # 4th row ----------
-        (0x544408, 'RollL ', Keycode.INS),
+        (0x544408, 'RollL ', Keycode.INSERT),
         (0x544408, 'Center', Keycode.KEYPAD_FIVE),
-        (0x544408, ' RollR', Keycode.DEL),
+        (0x544408, ' RollR', Keycode.DELETE),
         # Rotary Encoder ---
         (0x000000, None, Keycode.W),
         (0x000000, None, Keycode.L),
